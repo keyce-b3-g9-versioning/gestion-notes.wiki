@@ -50,3 +50,5 @@ L’affichage des statistiques de promotion est en cours de revue dans la [PR #4
 pytest -q
 ruff check .
 ```
+
+Les pull requests vers develop et main sont automatiquement vérifiées par GitHub Actions : Ruff, pytest et les messages de commit.
