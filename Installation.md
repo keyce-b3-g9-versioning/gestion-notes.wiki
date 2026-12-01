@@ -43,7 +43,7 @@ python -m gestion_notes donnees/exemple.csv --export classement.csv
 
 L’option JSON (`--json classement.json`) est disponible depuis la fusion de la [PR #43](https://github.com/keyce-b3-g9-versioning/gestion-notes/pull/43).
 
-L’affichage des statistiques de promotion est en cours de revue dans la [PR #44](https://github.com/keyce-b3-g9-versioning/gestion-notes/pull/44), liée à l’[issue #8](https://github.com/keyce-b3-g9-versioning/gestion-notes/issues/8). Il sera disponible après la fusion de cette PR.
+Les statistiques de promotion sont disponibles depuis la fusion de la [PR #44](https://github.com/keyce-b3-g9-versioning/gestion-notes/pull/44), liée à l’[issue #8](https://github.com/keyce-b3-g9-versioning/gestion-notes/issues/8).
 
 ## Vérifier le projet
 ```bash
